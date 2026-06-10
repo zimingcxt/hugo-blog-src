@@ -1,0 +1,34 @@
+baseURL = 'https://example.org/'
+locale = 'zh-cn'
+title = '我的极简博客'
+theme = 'PaperMod' # 核心：指定使用 PaperMod 主题
+
+# 允许 Hugo 生成搜索索引文件
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+# 导航菜单配置
+[[menu.main]]
+  name = "归档"
+  url = "archives/"
+  weight = 10
+
+[[menu.main]]
+  name = "搜索"
+  url = "search/"
+  weight = 20
+
+# PaperMod 自定义参数
+[params]
+  env = "production"
+  description = "这是一个专注于文字的极简空间"
+  
+  # 首页布局：由于你喜欢极简，这里开启 profileMode（个人简介模式）代替复杂的文章流
+  [params.profileMode]
+    enabled = true
+    title = "欢迎来到我的空间"
+    subtitle = "极简、纯文字、专注思考。"
+
+  # 开启搜索功能
+  [params.SearchConfig]
+    isSearchEnabled = true
