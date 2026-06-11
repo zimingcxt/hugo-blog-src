@@ -20,6 +20,7 @@ theme = 'PaperMod' # 核心：指定使用 PaperMod 主题
 
 # PaperMod 自定义参数
 [params]
+  ShowToc = true
   env = "production"
   description = "这是一个专注于文字的极简空间"
   

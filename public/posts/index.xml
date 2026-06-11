@@ -6,10 +6,74 @@
     <description>Recent content in Posts on 我的极简博客</description>
     <generator>Hugo</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 10 Jun 2026 01:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 11 Jun 2026 09:04:48 +0800</lastBuildDate>
     <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>这是一篇测试长标题看看它在主页排版表现如何</title>
+      <title>Md语法测试页面</title>
+      <link>http://localhost:1313/posts/md%E8%AF%AD%E6%B3%95%E6%B5%8B%E8%AF%95%E9%A1%B5%E9%9D%A2/</link>
+      <pubDate>Thu, 11 Jun 2026 09:04:48 +0800</pubDate>
+      <guid>http://localhost:1313/posts/md%E8%AF%AD%E6%B3%95%E6%B5%8B%E8%AF%95%E9%A1%B5%E9%9D%A2/</guid>
+      <description>&lt;h2 id=&#34;一标题共-6-级&#34;&gt;一、标题（共 6 级）&lt;/h2&gt;
+&lt;h1 id=&#34;一级标题-h1&#34;&gt;一级标题 H1&lt;/h1&gt;
+&lt;h2 id=&#34;二级标题-h2&#34;&gt;二级标题 H2&lt;/h2&gt;
+&lt;h3 id=&#34;三级标题-h3&#34;&gt;三级标题 H3&lt;/h3&gt;
+&lt;h4 id=&#34;四级标题-h4&#34;&gt;四级标题 H4&lt;/h4&gt;
+&lt;h5 id=&#34;五级标题-h5&#34;&gt;五级标题 H5&lt;/h5&gt;
+&lt;h6 id=&#34;六级标题-h6&#34;&gt;六级标题 H6&lt;/h6&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;二文本样式&#34;&gt;二、文本样式&lt;/h2&gt;
+&lt;h3 id=&#34;基础文本&#34;&gt;基础文本&lt;/h3&gt;
+&lt;p&gt;普通纯文本内容，日常书写使用。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;粗体文本&lt;/strong&gt;
+&lt;em&gt;斜体文本&lt;/em&gt;
+&lt;em&gt;&lt;strong&gt;粗斜体文本&lt;/strong&gt;&lt;/em&gt;
+&lt;del&gt;删除线文本&lt;/del&gt;
+==高亮文本==
+&lt;!-- raw HTML omitted --&gt;下划线文本&lt;!-- raw HTML omitted --&gt;&lt;/p&gt;
+&lt;h3 id=&#34;行内代码--转义字符&#34;&gt;行内代码 &amp;amp; 转义字符&lt;/h3&gt;
+&lt;p&gt;行内代码：&lt;code&gt;print(&amp;quot;Hello Markdown&amp;quot;)&lt;/code&gt;
+转义符号：* _ # [ ]&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;三列表&#34;&gt;三、列表&lt;/h2&gt;
+&lt;h3 id=&#34;无序列表&#34;&gt;无序列表&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;列表项 1&lt;/li&gt;
+&lt;li&gt;列表项 2
+&lt;ul&gt;
+&lt;li&gt;子列表项 A&lt;/li&gt;
+&lt;li&gt;子列表项 B&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;列表项 3&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;有序列表&#34;&gt;有序列表&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;第一项&lt;/li&gt;
+&lt;li&gt;第二项
+&lt;ol&gt;
+&lt;li&gt;二级有序项&lt;/li&gt;
+&lt;li&gt;二级有序项&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/li&gt;
+&lt;li&gt;第三项&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;任务列表&#34;&gt;任务列表&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;input checked=&#34;&#34; disabled=&#34;&#34; type=&#34;checkbox&#34;&gt; 已完成任务&lt;/li&gt;
+&lt;li&gt;&lt;input disabled=&#34;&#34; type=&#34;checkbox&#34;&gt; 未完成任务&lt;/li&gt;
+&lt;li&gt;&lt;input disabled=&#34;&#34; type=&#34;checkbox&#34;&gt; 待处理事项&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;四引用&#34;&gt;四、引用&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;p&gt;一级引用：引用一段文字内容&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;二级嵌套引用：多层引用效果&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;三级嵌套引用&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>这是一篇测试标题</title>
       <link>http://localhost:1313/posts/my-first-post/</link>
       <pubDate>Wed, 10 Jun 2026 01:00:00 +0800</pubDate>
       <guid>http://localhost:1313/posts/my-first-post/</guid>
