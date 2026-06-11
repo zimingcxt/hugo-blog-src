@@ -10,12 +10,12 @@ theme = 'PaperMod' # 核心：指定使用 PaperMod 主题
 # 导航菜单配置
 [[menu.main]]
   name = "归档"
-  url = "archives/"
+  url = "/archives/"
   weight = 10
 
 [[menu.main]]
   name = "搜索"
-  url = "search/"
+  url = "/search/"
   weight = 20
 
 # PaperMod 自定义参数
