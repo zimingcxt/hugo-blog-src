@@ -1,4 +1,4 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://blog.zimingcxt.cn/'
 locale = 'zh-cn'
 title = '我的极简博客'
 theme = 'PaperMod' # 核心：指定使用 PaperMod 主题
